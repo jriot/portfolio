@@ -1,0 +1,5 @@
+
+{
+  "buildCommand": "echo 'Build successfully skipped'",
+  "outputDirectory": "dist"
+}
